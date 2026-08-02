@@ -1,0 +1,7 @@
+target/
+generated/
+*.jar
+.DS_Store
+.idea/
+
+# Do NOT ignore modules/core — that is the submodule pointer and must be committed.

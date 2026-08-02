@@ -1,0 +1,7 @@
+[package]
+org = "samples"
+name = "card_api"
+version = "0.1.0"
+
+# The card validation module is not a Central dependency. It is a git submodule
+# checked out at modules/core, so it compiles as part of this package.
